@@ -1,0 +1,15 @@
+{
+	"scripts": {
+		"r": "tsx index.ts"
+	},
+	"dependencies": {
+		"canvas": "^3.1.0",
+		"tsx": "^4.20.2",
+		"typescript": "^5.8.3",
+		"wavefft": "^1.0.5",
+		"wavefile": "^11.0.0"
+	},
+	"devDependencies": {
+		"@types/node": "^24.0.1"
+	}
+}
